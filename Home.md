@@ -12,3 +12,4 @@
 - [4. 회의록](/TeamMyDaily/MyDaily_Android/wiki/4.-회의록)
   + [📃 201228 킥오프 회의](/TeamMyDaily/MyDaily_Android/wiki/📃-201228-킥오프-회의)
   + [📃 201231 안드 1차 회의](/TeamMyDaily/MyDaily_Android/wiki/📃-201231-안드-1차-회의)
+  + [📃 210103 안드 2차 회의](/TeamMyDaily/MyDaily_Android/wiki/📃-210103-안드-2차-회의)
