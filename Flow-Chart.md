@@ -1,0 +1,1 @@
+![img](/TeamMyDaily/4most-Android/blob/develop/wiki/image/210104_flowchart.png)
