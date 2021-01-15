@@ -15,10 +15,10 @@
   + [📃 210103 안드 2차 회의](/TeamMyDaily/4most-Android/wiki/📃-210103-안드-2차-회의)
   + [📃 210104 안드 3차 회의](/TeamMyDaily/4most-Android/wiki/📃-210105-안드-3차-회의)
   + [📃 210108 안드 4차 회의](/TeamMyDaily/4most-Android/wiki/📃-210108-안드-4차-회의)
-  + [📃 210108 안드 5차 회의](/TeamMyDaily/4most-Android/wiki/📃-210109-안드-5차-회의)
+  + [📃 210109 안드 5차 회의](/TeamMyDaily/4most-Android/wiki/📃-210109-안드-5차-회의)
   + [📃 210112 안드 6차 회의](/TeamMyDaily/4most-Android/wiki/📃-210112-안드-6차-회의)
-  + [📃 210112 안드 7차 회의](/TeamMyDaily/4most-Android/wiki/📃-210114-안드-7차-회의)
-  + [📃 210112 안드 8차 회의](/TeamMyDaily/4most-Android/wiki/📃-210115-안드-8차-회의)
+  + [📃 210114 안드 7차 회의](/TeamMyDaily/4most-Android/wiki/📃-210114-안드-7차-회의)
+  + [📃 210115 안드 8차 회의](/TeamMyDaily/4most-Android/wiki/📃-210115-안드-8차-회의)
 
 
 - [5. 구현 방법]()
